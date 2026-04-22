@@ -1,0 +1,14 @@
+{
+  "name": "vulnerable-node-app",
+  "version": "1.0.0",
+  "description": "A simple Node.js app with vulnerable dependencies for educational purposes",
+  "main": "app.js",
+  "scripts": {
+    "start": "node app.js"
+  },
+  "dependencies": {
+    "express": "4.16.0",
+    "lodash": "4.17.10",
+    "moment": "2.24.0"
+  }
+}
